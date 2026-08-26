@@ -1,18 +1,18 @@
-import Image from "next/image";
-import styles from "./page.module.css";
 import Banner from '@/components/Banner';
 import Card from '@/components/Card';
 
 export default function Home() {
   return (
-    <div className={styles.page}>
+    <div className="min-h-screen bg-stone-100">
       <main>
         <Banner />
-        <div style={{margin: "20px", display: "flex", flexDirection:"row", flexWrap: "wrap", justifyContent:"space-between", alignContent:"flex-start"}}>
-          <Card imgSrc='/img/bloom.jpg' venueName="The Bloom Pavilion"/>
-          <Card imgSrc='/img/sparkspace.jpg' venueName="Spark Space"/>
-          <Card imgSrc='/img/grandtable.jpg' venueName="The Grand Table"/>
-        </div>
+        <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
+          <div className="flex flex-wrap gap-6">
+            <Card imgSrc='/img/bloom.jpg' venueName="The Bloom Pavilion"/>
+            <Card imgSrc='/img/sparkspace.jpg' venueName="Spark Space"/>
+            <Card imgSrc='/img/grandtable.jpg' venueName="The Grand Table"/>
+          </div>
+        </section>
       </main>
     </div>
   );
